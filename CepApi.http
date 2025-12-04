@@ -1,0 +1,6 @@
+@CepApi_HostAddress = http://localhost:5168
+
+GET {{CepApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
